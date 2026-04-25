@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/*  fills screen */
+.main-container {
+  min-height: 100vh;
+  padding: 20px;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Light Mode */
+body.light-mode {
+  background-color: #f0f2f5;
+  color: #000;
+}
+
+.light-mode .main-container {
+  background-color: #f0f2f5;
+  color: #000;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+.dark-mode .main-container {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+.dark-mode .ant-table,
+.dark-mode .ant-input,
+.dark-mode .ant-btn,
+.dark-mode .ant-pagination {
+  background-color: #1f1f1f !important;
+  color: #f0f0f0 !important;
+  border-color: #444 !important;
+}
+
+.dark-mode .ant-input::placeholder {
+  color: #aaa !important;
+}
+
+.dark-mode .ant-btn {
+  background-color: #333 !important;
+}
+
+.dark-mode .ant-pagination-item a {
+  color: #f0f0f0 !important;
+}
+
+.dark-mode .ant-table-thead > tr > th {
+  background-color: #1a1a1a !important;
+  color: #fff !important;
+}
+
+.light-mode .ant-table {
+  background-color: #fff;
+}
